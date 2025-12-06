@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    background:url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2000&q=80") no-repeat center center/cover;
+    font-family:'Poppins',sans-serif;
+    display:flex;justify-content:center;align-items:center;
+    height:100vh;
+}
+.overlay{
+    position:fixed;inset:0;background:rgba(0,0,0,.45);
+    backdrop-filter:blur(3px);z-index:-1;
+}
+.screen{
+    width:90%;max-width:430px;background:#fff;padding:35px;text-align:center;
+    border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.4);
+    animation:fade .5s ease;
+}
+@keyframes fade{from{opacity:0;transform:scale(.9);}to{opacity:1;transform:scale(1);}}
+
+.logo{width:75px;margin-bottom:10px;}
+h1{font-size:28px;font-weight:600;margin-bottom:15px;}
+.sub{color:#666;margin-bottom:10px;}
+
+input{width:100%;padding:12px;font-size:16px;border-radius:8px;
+    border:2px solid #ddd;margin-bottom:15px;}
+input:focus{border-color:#007bff;}
+
+button{
+    width:100%;padding:12px;font-size:17px;font-weight:600;border:none;
+    background:#007bff;color:#fff;border-radius:10px;cursor:pointer;
+    transition:.3s;
+}
+button:hover{background:#0056d1;}
+
+#optionsBox button{background:#f5f7ff;margin-top:10px;color:#111;text-align:left;}
+#optionsBox button:hover{transform:scale(1.03);}
+.correct{background:#28a745!important;color:#fff!important;}
+.wrong{background:#dc3545!important;color:#fff!important;}
+
+.next-btn{background:#ff9800!important;margin-top:15px;}
+.next-btn:hover{background:#e68900!important;}
+
+.hide{display:none;}
